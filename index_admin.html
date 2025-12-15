@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Адмін Панель - Варіант 5</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header-area">
+      <div class="block-x"><h2>LOGO</h2></div>
+      <div class="block-1"><p>Адміністративна панель</p></div>
+    </header>
+
+    <div class="middle-wrapper">
+      <aside class="block-2">
+        <h3>Навігація</h3>
+        <ul>
+          <li><a href="index_admin.html">Адмінка</a></li>
+          <li>
+            <a href="index_client.html" target="_blank">Сторінка Клієнта</a>
+          </li>
+        </ul>
+      </aside>
+
+      <main class="center-column">
+        <section class="block-3"><h3>Header Content</h3></section>
+
+        <section class="block-4">
+          <h2>Конструктор Меню (Dropdown)</h2>
+          <p>Додайте пункти меню та натисніть "Зберегти".</p>
+          <br />
+
+          <div id="inputs-container"></div>
+
+          <button onclick="addMenuItem()" class="btn add-btn">
+            + Додати пункт
+          </button>
+          <hr />
+          <button onclick="saveMenuToServer()" class="btn save-btn">
+            ЗБЕРЕГТИ НА СЕРВЕР
+          </button>
+          <p id="status-msg" style="margin-top: 10px; font-weight: bold"></p>
+        </section>
+
+        <section class="block-6"><h3>Footer Content</h3></section>
+      </main>
+
+      <aside class="block-5">
+        <h3>Info</h3>
+        <p>Права панель</p>
+      </aside>
+    </div>
+
+    <footer class="footer-area">
+      <div class="block-7"><p>&copy; 2025 Lab Work</p></div>
+      <div class="block-y"><h2>Socials</h2></div>
+    </footer>
+
+    <script src="js/admin.js"></script>
+  </body>
+</html>
